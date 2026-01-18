@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* CONTENEDOR FULL SCREEN VERTICAL */
+.screen {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* VIDEO EN FORMATO VERTICAL */
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* OVERLAY DE TEXTO */
+.overlay {
+    position: absolute;
+    bottom: 8%;
+    left: 15%;
+    right: 15%;
+    color: white;
+    text-align: left;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.85);
+}
+
+/* NOMBRE DEL PRODUCTO */
+#producto {
+    font-size: 4.2vh;
+    margin-bottom: 1.5vh;
+}
+
+/* CAJA DE PRECIO */
+.price-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.4vh;
+}
+
+/* SIGNO PESO */
+.currency {
+    font-size: 4vh;
+    margin-top: 0.6vh;
+}
+
+/* PRECIO GRANDE */
+#precio {
+    font-size: 6vh;
+    font-weight: 800;
+    color: #FFD700;
+    line-height: 1;
+}
